@@ -1,0 +1,8 @@
+{"id":"c1_a1","cycle":"1","arm":"A","contract":"benchmark-dual","seed":"main","scope":"end-to-end","world":2,"updates":8,"rows":542545,"games":28915,"seconds":13.097152870002901,"trace":"matched-dual","parity":true}
+{"id":"c1_b1","cycle":"1","arm":"B","contract":"benchmark-dual","seed":"main","scope":"end-to-end","world":2,"updates":8,"rows":542545,"games":28915,"seconds":13.000064630999987,"trace":"matched-dual","parity":true}
+{"id":"c1_b2","cycle":"1","arm":"B","contract":"benchmark-dual","seed":"main","scope":"end-to-end","world":2,"updates":8,"rows":542545,"games":28915,"seconds":12.93816536400118,"trace":"matched-dual","parity":true}
+{"id":"c1_a2","cycle":"1","arm":"A","contract":"benchmark-dual","seed":"main","scope":"end-to-end","world":2,"updates":8,"rows":542545,"games":28915,"seconds":13.024169098003767,"trace":"matched-dual","parity":true}
+{"id":"c2_a1","cycle":"2","arm":"A","contract":"benchmark-dual","seed":"main","scope":"end-to-end","world":2,"updates":8,"rows":542545,"games":28915,"seconds":13.11707403800392,"trace":"matched-dual","parity":true}
+{"id":"c2_b1","cycle":"2","arm":"B","contract":"benchmark-dual","seed":"main","scope":"end-to-end","world":2,"updates":8,"rows":542545,"games":28915,"seconds":12.981205702002626,"trace":"matched-dual","parity":true}
+{"id":"c2_b2","cycle":"2","arm":"B","contract":"benchmark-dual","seed":"main","scope":"end-to-end","world":2,"updates":8,"rows":542545,"games":28915,"seconds":13.014581855997676,"trace":"matched-dual","parity":true}
+{"id":"c2_a2","cycle":"2","arm":"A","contract":"benchmark-dual","seed":"main","scope":"end-to-end","world":2,"updates":8,"rows":542545,"games":28915,"seconds":13.069124237001233,"trace":"matched-dual","parity":true}

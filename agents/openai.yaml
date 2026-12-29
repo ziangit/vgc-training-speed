@@ -1,0 +1,4 @@
+interface:
+  display_name: "VGC Training Speed"
+  short_description: "Profile VGC training and validate GPU speedups"
+  default_prompt: "Use $vgc-training-speed to find bottlenecks in my VGC trainer, verify training parity, and report end-to-end throughput."
